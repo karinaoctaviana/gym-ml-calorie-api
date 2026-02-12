@@ -6,28 +6,25 @@ to predict calories burned during workout sessions.
 ### 🔬 Architecture Overview
 
 ```python
-import tensorflow as tf
-from tensorflow.keras.models import Sequential
-from tensorflow.keras.layers import Dense
+Model Architecture:
+Dense(32, activation='relu')
+Dense(16, activation='relu')
+Dense(1)
+Total Parameters: 897
 
-model = Sequential([
-    Dense(16, activation="relu", input_shape=(4,)),
-    Dense(8, activation="relu"),
-    Dense(1)
-])
 ```
 ### ⚙️ Model Summary
 ```python
-Model: "sequential"
-_________________________________________________
- Layer (type)                Output Shape        Param #
-=================================================
- dense (Dense)               (None, 16)         80
- dense_1 (Dense)             (None, 8)          136
- dense_2 (Dense)             (None, 1)          9
-=================================================
-Total params: 225
-Trainable params: 225
+Model: "sequential_3"
+
+Layer (type)      Output Shape   Param #
+------------------------------------------------
+dense_9 (Dense)   (None, 32)     352
+dense_10 (Dense)  (None, 16)     528
+dense_11 (Dense)  (None, 1)      17
+------------------------------------------------
+Total params: 897
+Trainable params: 897
 Non-trainable params: 0
 ```
 ### 📊 Input Features
