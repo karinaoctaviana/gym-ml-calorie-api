@@ -51,17 +51,17 @@ Non-trainable params: 0
 gym-ml-api/
 │
 ├── app/
-│ └── main.py # FastAPI application
+│ └── main.py 
 │
-├── gym_calorie_model.h5 # Trained TensorFlow model
-├── scaler.pkl # Feature scaler
+├── gym_calorie_model.h5 
+├── scaler.pkl 
 │
-├── Dockerfile # Container configuration
-├── requirements.txt # Python dependencies
+├── Dockerfile 
+├── requirements.txt 
 │
 ├── .github/
 │ └── workflows/
-│ └── ci.yml # GitHub Actions CI pipeline
+│ └── ci.yml 
 │
 └── README.md
 ```
@@ -99,7 +99,7 @@ Swagger UI:
 http://localhost:8000/docs
 ## 💡 Why Docker?
 * Ensures environment consistency
-* Avoids local dependency conflicts (protobuf trauma 👀)
+* Avoids local dependency conflicts (protobuf trauma)
 * Ready for cloud deployment (Render / Railway / AWS)
 
 ---
@@ -166,8 +166,8 @@ jobs:
 - Add unit testing with Pytest
 - Add model performance logging
 - Convert model to TensorFlow Lite for mobile deployment
-- Add monitoring (Prometheus / Grafana)
-- Deploy to cloud (Render / Railway / GCP)
+- Add monitoring (Prometheus / Amazon CloudWatch)
+- Deploy to cloud (Render / Railway / AWS)
 ```
 # 💫 Personal Touch
 ### 💫 About This Project
