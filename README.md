@@ -100,7 +100,7 @@ http://localhost:8000/docs
 ## 💡 Why Docker?
 * Ensures environment consistency
 * Avoids local dependency conflicts (protobuf trauma 👀)
-* Ready for cloud deployment (Render / Railway / VPS)
+* Ready for cloud deployment (Render / Railway / AWS)
 
 ---
 
